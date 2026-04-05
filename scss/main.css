@@ -1,0 +1,1282 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  color: #3A3A5C;
+  background-color: #FFFFFF;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "Baloo 2", cursive;
+  color: #1A1A2E;
+  line-height: 1.2;
+}
+
+.section-title {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: #1A1A2E;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: rgb(97.44, 97.44, 154.56);
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.highlight {
+  color: #FF6B35;
+  position: relative;
+}
+
+.navbar-custom {
+  background: #FFFFFF;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+  padding: 0.6rem 0;
+}
+.navbar-custom .brand-name {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1A1A2E;
+}
+.navbar-custom .brand-accent {
+  color: #FF6B35;
+}
+.navbar-custom .nav-link {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  color: #3A3A5C;
+  border-radius: 100px;
+  padding: 0.4rem 0.9rem;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+}
+.navbar-custom .nav-link:hover, .navbar-custom .nav-link.active {
+  background: rgb(255, 248.9920792079, 246.8);
+  color: #FF6B35;
+}
+.navbar-custom .btn-material {
+  background: #FF6B35;
+  color: #FFFFFF !important;
+  padding: 0.4rem 1.1rem;
+}
+.navbar-custom .btn-material:hover {
+  background: rgb(255, 77.1069306931, 12.2);
+  color: #FFFFFF !important;
+}
+.navbar-custom .navbar-toggler {
+  border: 2px solid #FF6B35;
+  border-radius: 12px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #FFF8F0 0%, #FFE8D6 40%, #E8F4FD 100%);
+  padding: 80px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 210, 63, 0.3), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.min-vh-hero {
+  min-height: 85vh;
+}
+
+.badge-age {
+  display: inline-block;
+  background: #FFD23F;
+  color: #1A1A2E;
+  font-weight: 800;
+  padding: 0.4rem 1.2rem;
+  border-radius: 100px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  animation: fadeInDown 0.6s ease;
+}
+
+.hero-title {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: #1A1A2E;
+  margin-bottom: 1.2rem;
+  animation: fadeInDown 0.7s ease;
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  color: #3A3A5C;
+  max-width: 480px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+  animation: fadeInDown 0.8s ease;
+}
+
+.mascot-wrapper {
+  position: relative;
+  display: inline-block;
+  animation: fadeIn 1s ease;
+}
+
+.mascot-img {
+  max-width: 420px;
+  width: 90%;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+  transition: transform 0.3s ease;
+}
+.mascot-img:hover {
+  transform: scale(1.03);
+}
+
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+.floating-badge {
+  position: absolute;
+  background: #FFFFFF;
+  border-radius: 100px;
+  padding: 0.5rem 1rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  white-space: nowrap;
+}
+.floating-badge.badge-1 {
+  top: 15%;
+  left: -10%;
+  animation: floatBadge 2.5s ease-in-out infinite;
+}
+.floating-badge.badge-2 {
+  top: 30%;
+  right: -8%;
+  animation: floatBadge 3s ease-in-out infinite 0.5s;
+}
+.floating-badge.badge-3 {
+  bottom: 30%;
+  left: -8%;
+  animation: floatBadge 2.8s ease-in-out infinite 1s;
+}
+.floating-badge.badge-4 {
+  bottom: 18%;
+  right: -5%;
+  animation: floatBadge 3.2s ease-in-out infinite 1.5s;
+}
+@media (max-width: 768px) {
+  .floating-badge {
+    display: none;
+  }
+}
+
+.btn-primary-custom {
+  background: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 100px;
+  font-family: "Baloo 2", cursive;
+  font-weight: 700;
+  padding: 0.8rem 1.8rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+.btn-primary-custom:hover {
+  background: rgb(255, 77.1069306931, 12.2);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(255, 107, 53, 0.5);
+}
+
+.btn-outline-custom {
+  background: transparent;
+  color: #FF6B35;
+  border: 2.5px solid #FF6B35;
+  border-radius: 100px;
+  font-family: "Baloo 2", cursive;
+  font-weight: 700;
+  padding: 0.8rem 1.8rem;
+  transition: all 0.3s ease;
+}
+.btn-outline-custom:hover {
+  background: #FF6B35;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.social-follow .follow-text {
+  font-weight: 700;
+  color: #3A3A5C;
+  margin-bottom: 0.5rem;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-size: 1.2rem;
+  color: #1A1A2E;
+  transition: all 0.3s ease;
+}
+.social-btn:hover {
+  background: #FF6B35;
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.wave-bottom {
+  line-height: 0;
+}
+.wave-bottom svg {
+  display: block;
+  width: 100%;
+}
+
+.sections-cards {
+  background: #FFFFFF;
+}
+.sections-cards .card-section {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  height: 100%;
+  color: #3A3A5C;
+}
+.sections-cards .card-section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+.sections-cards .card-section .card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.sections-cards .card-section h3 {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+.sections-cards .card-section p {
+  color: rgb(87.58, 87.58, 138.92);
+  margin-bottom: 1rem;
+  flex: 1;
+}
+.sections-cards .card-section .card-cta {
+  font-weight: 700;
+  color: #FF6B35;
+  font-size: 0.95rem;
+}
+.sections-cards .card-section.card-videos {
+  border-color: #FF6B35;
+}
+.sections-cards .card-section.card-videos:hover {
+  background: white;
+}
+.sections-cards .card-section.card-videos h3 {
+  color: #FF6B35;
+}
+.sections-cards .card-section.card-canciones {
+  border-color: #A855F7;
+}
+.sections-cards .card-section.card-canciones:hover {
+  background: white;
+}
+.sections-cards .card-section.card-canciones h3 {
+  color: #A855F7;
+}
+.sections-cards .card-section.card-juegos {
+  border-color: #10B981;
+}
+.sections-cards .card-section.card-juegos:hover {
+  background: rgb(205.2985074627, 250.7014925373, 235.6567164179);
+}
+.sections-cards .card-section.card-juegos h3 {
+  color: #10B981;
+}
+.sections-cards .card-section.card-comunidad {
+  border-color: #3B82F6;
+}
+.sections-cards .card-section.card-comunidad:hover {
+  background: white;
+}
+.sections-cards .card-section.card-comunidad h3 {
+  color: #3B82F6;
+}
+.sections-cards .card-section.card-material {
+  border-color: #F59E0B;
+}
+.sections-cards .card-section.card-material:hover {
+  background: rgb(252.6299212598, 232.0102362205, 197.1700787402);
+}
+.sections-cards .card-section.card-material h3 {
+  color: #F59E0B;
+}
+
+.about-section {
+  background: #FFF8F0;
+}
+.about-section .badge-section {
+  display: inline-block;
+  background: #4ECDC4;
+  color: #1A1A2E;
+  font-weight: 800;
+  padding: 0.4rem 1.2rem;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.about-section .about-title {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+}
+.about-section .about-text {
+  font-size: 1.05rem;
+  color: #3A3A5C;
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+.about-section .about-img {
+  border-radius: 32px;
+  filter: drop-shadow(0 16px 40px rgba(0, 0, 0, 0.12));
+  animation: floating 4s ease-in-out infinite;
+}
+
+.development-list {
+  list-style: none;
+  padding: 0;
+}
+.development-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(58, 58, 92, 0.08);
+  font-size: 1rem;
+}
+.development-list li .dev-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.rrss-banner {
+  background: linear-gradient(135deg, #1A1A2E, rgb(16.7916666667, 16.7916666667, 29.7083333333));
+}
+.rrss-banner .rrss-title {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.rrss-banner .rrss-sub {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0;
+}
+.rrss-banner .rrss-card {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 0.9rem 1.6rem;
+  color: #FFFFFF;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+.rrss-banner .rrss-card i {
+  font-size: 1.4rem;
+}
+.rrss-banner .rrss-card:hover {
+  background: #FF6B35;
+  border-color: #FF6B35;
+  transform: translateY(-3px);
+}
+
+.page-hero {
+  padding: 70px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero--videos {
+  background: linear-gradient(135deg, #FFF3EE, #FFD4C2);
+}
+.page-hero--canciones {
+  background: linear-gradient(135deg, #F5F0FF, #E5D0FF);
+}
+.page-hero--juegos {
+  background: linear-gradient(135deg, #EEFAF6, #C6F0E4);
+}
+.page-hero--comunidad {
+  background: linear-gradient(135deg, #EEF4FF, #C7DCFF);
+}
+.page-hero--material {
+  background: linear-gradient(135deg, #FFFBEE, #FFF0B0);
+}
+.page-hero .page-hero-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: bounceIn 0.8s ease;
+}
+.page-hero .page-hero-title {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  margin-bottom: 0.8rem;
+}
+.page-hero .page-hero-desc {
+  font-size: 1.15rem;
+  color: #3A3A5C;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.filter-btn {
+  background: rgba(26, 26, 46, 0.06);
+  border: 2px solid transparent;
+  border-radius: 100px;
+  padding: 0.5rem 1.2rem;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  color: #3A3A5C;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: #FF6B35;
+  color: #FFFFFF;
+  border-color: #FF6B35;
+}
+
+.video-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.video-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+.video-card:hover .play-overlay {
+  opacity: 1;
+}
+
+.video-thumb {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+}
+.video-thumb img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.video-thumb:hover img {
+  transform: scale(1.05);
+}
+
+.play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 26, 46, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.play-overlay i {
+  font-size: 3.5rem;
+  color: #FFFFFF;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+}
+
+.video-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #1A1A2E;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 100px;
+}
+
+.video-info {
+  padding: 1.2rem;
+}
+.video-info .video-title {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+.video-info .video-desc {
+  font-size: 0.9rem;
+  color: rgb(97.44, 97.44, 154.56);
+  margin-bottom: 0.8rem;
+}
+.video-info .video-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: rgb(128.04, 128.04, 174.96);
+  font-weight: 600;
+}
+
+.song-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.song-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.song-cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+.song-cover .song-emoji {
+  font-size: 3.5rem;
+}
+.song-cover.cover-amarillo {
+  background: linear-gradient(135deg, #FFE082, #FFCA28);
+}
+.song-cover.cover-azul {
+  background: linear-gradient(135deg, #90CAF9, #42A5F5);
+}
+.song-cover.cover-verde {
+  background: linear-gradient(135deg, #A5D6A7, #66BB6A);
+}
+.song-cover.cover-rojo {
+  background: linear-gradient(135deg, #EF9A9A, #EF5350);
+}
+.song-cover.cover-morado {
+  background: linear-gradient(135deg, #CE93D8, #AB47BC);
+}
+.song-cover.cover-naranja {
+  background: linear-gradient(135deg, #FFCC80, #FFA726);
+}
+
+.song-body {
+  padding: 1.2rem;
+}
+.song-body .song-title {
+  font-family: "Baloo 2", cursive;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+.song-body .song-desc {
+  font-size: 0.88rem;
+  color: rgb(97.44, 97.44, 154.56);
+  margin-bottom: 0.8rem;
+}
+.song-body .song-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.song-body .song-tag {
+  background: #FFF8F0;
+  border-radius: 100px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #3A3A5C;
+}
+
+.song-player {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.play-song-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.play-song-btn:hover {
+  background: rgb(255, 69.6336633663, 2);
+  transform: scale(1.1);
+}
+
+.song-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex: 1;
+}
+.song-wave span {
+  display: block;
+  width: 4px;
+  border-radius: 2px;
+  background: rgb(255, 181.7326732673, 155);
+  animation: waveBar 1.2s ease-in-out infinite;
+}
+.song-wave span:nth-child(1) {
+  height: 12px;
+  animation-delay: 0.1s;
+}
+.song-wave span:nth-child(2) {
+  height: 16px;
+  animation-delay: 0.2s;
+}
+.song-wave span:nth-child(3) {
+  height: 20px;
+  animation-delay: 0.3s;
+}
+.song-wave span:nth-child(4) {
+  height: 24px;
+  animation-delay: 0.4s;
+}
+.song-wave span:nth-child(5) {
+  height: 28px;
+  animation-delay: 0.5s;
+}
+
+.song-duration {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: rgb(128.04, 128.04, 174.96);
+}
+
+.music-notes-bar {
+  background: #FFF8F0;
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  letter-spacing: 1rem;
+  overflow: hidden;
+  animation: scrollNotes 8s linear infinite;
+}
+
+.game-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.game-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.game-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem;
+  position: relative;
+}
+.game-img .game-big-emoji {
+  font-size: 4rem;
+}
+.game-img--memoria {
+  background: linear-gradient(135deg, #B2EBF2, #80DEEA);
+}
+.game-img--colores {
+  background: linear-gradient(135deg, #FFCCBC, #FF8A65);
+}
+.game-img--numeros {
+  background: linear-gradient(135deg, #C8E6C9, #66BB6A);
+}
+.game-img--letras {
+  background: linear-gradient(135deg, #D1C4E9, #9575CD);
+}
+.game-img--formas {
+  background: linear-gradient(135deg, #FFF9C4, #FFF176);
+}
+.game-img--puzzle {
+  background: linear-gradient(135deg, #F8BBD9, #F48FB1);
+}
+
+.game-body {
+  padding: 1.3rem;
+}
+.game-body .game-age-badge {
+  display: inline-block;
+  background: #FFF8F0;
+  border-radius: 100px;
+  padding: 0.25rem 0.8rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #3A3A5C;
+  margin-bottom: 0.6rem;
+}
+.game-body .game-title {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+.game-body .game-desc {
+  font-size: 0.88rem;
+  color: rgb(97.44, 97.44, 154.56);
+  margin-bottom: 0.8rem;
+}
+.game-body .game-skills {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.game-body .skill-tag {
+  background: #FFF8F0;
+  border-radius: 100px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.btn-game {
+  width: 100%;
+  background: #10B981;
+  color: #FFFFFF;
+  border-radius: 100px;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.2s ease;
+  text-align: center;
+  display: block;
+}
+.btn-game:hover {
+  background: rgb(12.752238806, 147.447761194, 102.8149253731);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.stat-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+.stat-card .stat-number {
+  display: block;
+  font-family: "Baloo 2", cursive;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #FF6B35;
+}
+.stat-card .stat-label {
+  font-size: 0.9rem;
+  color: rgb(97.44, 97.44, 154.56);
+  font-weight: 600;
+}
+
+.channel-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.channel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+.channel-card .channel-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.channel-card h3 {
+  font-family: "Baloo 2", cursive;
+  font-weight: 800;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.channel-card p {
+  font-size: 0.9rem;
+  color: rgb(97.44, 97.44, 154.56);
+  margin-bottom: 0.8rem;
+}
+.channel-card .channel-followers {
+  display: block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  color: rgb(128.04, 128.04, 174.96);
+}
+.channel-card.channel-instagram .channel-icon {
+  color: #E4405F;
+}
+.channel-card.channel-youtube .channel-icon {
+  color: #FF0000;
+}
+.channel-card.channel-tiktok .channel-icon {
+  color: #000000;
+}
+.channel-card.channel-facebook .channel-icon {
+  color: #1877F2;
+}
+.channel-card.channel-whatsapp .channel-icon {
+  color: #25D366;
+}
+
+.btn-channel {
+  background: #FF6B35;
+  color: #FFFFFF;
+  border-radius: 100px;
+  font-weight: 700;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+.btn-channel:hover {
+  background: rgb(255, 77.1069306931, 12.2);
+  color: #FFFFFF;
+}
+
+.testimonio-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.testimonio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+.testimonio-card .testimonio-stars {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+.testimonio-card .testimonio-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #3A3A5C;
+  margin-bottom: 1.2rem;
+  font-style: italic;
+}
+.testimonio-card .testimonio-author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.testimonio-card .testimonio-author .testimonio-avatar {
+  font-size: 2rem;
+}
+.testimonio-card .testimonio-author strong {
+  display: block;
+  font-weight: 700;
+}
+.testimonio-card .testimonio-author span {
+  font-size: 0.82rem;
+  color: rgb(128.04, 128.04, 174.96);
+}
+
+.newsletter-box {
+  background: linear-gradient(135deg, rgb(255, 237.7821782178, 231.5), rgb(255, 227.9296875, 139.5));
+  border-radius: 32px;
+  padding: 3rem 2rem;
+}
+.newsletter-box h2 {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+.newsletter-box .newsletter-input {
+  border: 2px solid rgba(26, 26, 46, 0.12);
+  border-radius: 100px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-family: "Nunito", sans-serif;
+  min-width: 280px;
+  outline: none;
+}
+.newsletter-box .newsletter-input:focus {
+  border-color: #FF6B35;
+}
+.newsletter-box .newsletter-legal {
+  font-size: 0.8rem;
+  color: rgb(128.04, 128.04, 174.96);
+  margin-top: 1rem;
+}
+
+.material-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+.material-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.material-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-size: 3.5rem;
+}
+.material-preview.mat-azul {
+  background: linear-gradient(135deg, #BBDEFB, #90CAF9);
+}
+.material-preview.mat-verde {
+  background: linear-gradient(135deg, #C8E6C9, #A5D6A7);
+}
+.material-preview.mat-amarillo {
+  background: linear-gradient(135deg, #FFF9C4, #FFF176);
+}
+.material-preview.mat-rojo {
+  background: linear-gradient(135deg, #FFCDD2, #EF9A9A);
+}
+.material-preview.mat-morado {
+  background: linear-gradient(135deg, #E1BEE7, #CE93D8);
+}
+.material-preview.mat-naranja {
+  background: linear-gradient(135deg, #FFE0B2, #FFCC80);
+}
+
+.material-body {
+  padding: 1.3rem;
+}
+.material-body .material-tag {
+  display: inline-block;
+  background: #FFF8F0;
+  border-radius: 100px;
+  padding: 0.25rem 0.8rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+.material-body .material-title {
+  font-family: "Baloo 2", cursive;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+.material-body .material-desc {
+  font-size: 0.88rem;
+  color: rgb(97.44, 97.44, 154.56);
+  margin-bottom: 0.8rem;
+}
+.material-body .material-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.82rem;
+  color: rgb(128.04, 128.04, 174.96);
+  font-weight: 600;
+}
+.material-body .material-meta .material-free {
+  background: #D4EDDA;
+  color: #155724;
+  border-radius: 100px;
+  padding: 0.2rem 0.7rem;
+  font-weight: 800;
+}
+
+.btn-download {
+  width: 100%;
+  background: #F59E0B;
+  color: #1A1A2E;
+  border-radius: 100px;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  text-align: center;
+  display: block;
+  transition: all 0.2s ease;
+}
+.btn-download:hover {
+  background: rgb(206.7275590551, 133.0173228346, 8.4724409449);
+  color: #1A1A2E;
+  transform: translateY(-2px);
+}
+
+.padres-visual {
+  position: relative;
+  display: inline-block;
+  padding: 2rem;
+}
+.padres-visual .padres-emoji {
+  font-size: 7rem;
+  display: block;
+}
+.padres-visual .padres-bubble {
+  position: absolute;
+  background: #FFFFFF;
+  border-radius: 100px;
+  padding: 0.5rem 1.2rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+.padres-visual .padres-bubble.bubble-1 {
+  top: 5%;
+  right: 0;
+  animation: floatBadge 2.5s ease-in-out infinite;
+}
+.padres-visual .padres-bubble.bubble-2 {
+  bottom: 30%;
+  left: -10%;
+  animation: floatBadge 3s ease-in-out infinite 0.7s;
+}
+.padres-visual .padres-bubble.bubble-3 {
+  bottom: 10%;
+  right: 5%;
+  animation: floatBadge 2.8s ease-in-out infinite 1.2s;
+}
+
+.site-footer {
+  background: #1A1A2E;
+}
+.site-footer .footer-desc {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.site-footer .footer-heading {
+  font-family: "Baloo 2", cursive;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+}
+.site-footer .footer-links {
+  list-style: none;
+  padding: 0;
+}
+.site-footer .footer-links li {
+  margin-bottom: 0.5rem;
+}
+.site-footer .footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.site-footer .footer-links a:hover {
+  color: #FF6B35;
+}
+.site-footer .social-btn-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+}
+.site-footer .social-btn-footer:hover {
+  background: #FF6B35;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+.site-footer .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.site-footer .footer-bottom p {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+}
+@keyframes floatBadge {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  70% {
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes waveBar {
+  0%, 100% {
+    transform: scaleY(0.5);
+  }
+  50% {
+    transform: scaleY(1.5);
+  }
+}
+@keyframes scrollNotes {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 60px;
+  }
+  .min-vh-hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+  .mascot-img {
+    max-width: 280px;
+  }
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .channel-card {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: 1.9rem;
+  }
+  .hero-desc {
+    font-size: 1rem;
+  }
+  .page-hero {
+    padding: 50px 0 40px;
+  }
+  .newsletter-input {
+    min-width: 100%;
+  }
+  .song-cover {
+    padding: 1.5rem;
+  }
+  .song-cover .song-emoji {
+    font-size: 2.5rem;
+  }
+  .padres-bubble {
+    display: none;
+  }
+  .stat-card {
+    padding: 1rem 0.5rem;
+  }
+  .stat-card .stat-number {
+    font-size: 1.4rem;
+  }
+}
+@media (max-width: 480px) {
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .rrss-card {
+    padding: 0.7rem 1rem;
+    font-size: 0.9rem;
+  }
+  .material-preview {
+    padding: 1.5rem;
+    font-size: 2.5rem;
+  }
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Amocho Kids. Aprende, juega y crece. Contenido educativo para niños de 2 a 5 años: videos, canciones, juegos y recursos para papás." />
+  <meta name="keywords" content="educación infantil, niños 2 a 5 años, aprendizaje temprano, canciones infantiles, juegos educativos" />
+  <meta name="author" content="Amocho Kids" />
+  <meta property="og:title" content="Amocho Kids. Aprender es divertido" />
+  <meta property="og:description" content="Contenido educativo y lúdico para niños de 2 a 5 años. Únete a la comunidad Amocho." />
+  <meta property="og:image" content="images/amochokids" />
+  <meta property="og:type" content="website" />
+  <title>Amocho Kids. Aprender es divertido</title>
+    <link rel="icon" type="image/x-icon" href="images/AmochoKids.png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- CSS compilado desde SASS -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ===== BARRA DE NAVEGACIÓN ===== -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/AmochoKids.png" alt="Mascota Amocho Kids, un panda rojo educador" width="50" height="50" />
+        <span class="brand-name">Amocho <span class="brand-accent">Kids</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-house-heart-fill"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/videos.html"><i class="bi bi-play-circle-fill"></i> Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/canciones.html"><i class="bi bi-music-note-beamed"></i> Canciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/juegos.html"><i class="bi bi-controller"></i> Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/comunidad.html"><i class="bi bi-people-fill"></i> Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link btn-material" href="pages/material.html"><i class="bi bi-download"></i> Material</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero-section" aria-label="Sección principal de bienvenida">
+    <div class="container">
+      <div class="row align-items-center min-vh-hero">
+        <div class="col-lg-6 hero-text order-2 order-lg-1">
+          <span class="badge-age">Para niños de 2 a 5 años 🌟</span>
+          <h1 class="hero-title">¡Aprender es<br /><span class="highlight">súper divertido!</span></h1>
+          <p class="hero-desc">En Amocho Kids combinamos juego, música y aprendizaje para ayudar a los más pequeños a desarrollar sus habilidades esenciales.</p>
+          <div class="hero-buttons d-flex flex-wrap gap-3">
+            <a href="pages/videos.html" class="btn btn-primary-custom btn-lg">
+              <i class="bi bi-play-fill"></i> ¡Empezar a aprender!
+            </a>
+            <a href="pages/comunidad.html" class="btn btn-outline-custom btn-lg">
+              <i class="bi bi-people-fill"></i> Únete a la comunidad
+            </a>
+          </div>
+          <!-- Seguir en redes -->
+<div class="social-follow mt-4">
+  <p class="follow-text">Síguenos en redes sociales</p>
+  <div class="d-flex gap-3">
+    <a href="https://www.instagram.com/amochokids" class="social-btn" aria-label="Instagram de Amocho Kids" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-instagram"></i>
+    </a>
+    <a href="https://www.youtube.com/@amochokids" class="social-btn" aria-label="YouTube de Amocho Kids" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-youtube"></i>
+    </a>
+    <a href="https://www.tiktok.com/@amochokids" class="social-btn" aria-label="TikTok de Amocho Kids" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-tiktok"></i>
+    </a>
+    <a href="https://www.facebook.com/amochokids" class="social-btn" aria-label="Facebook de Amocho Kids" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-facebook"></i>
+    </a>
+  </div>
+</div>
+        </div>
+        <div class="col-lg-6 hero-image order-1 order-lg-2 text-center">
+          <div class="mascot-wrapper">
+            <img src="images/AmochoKids.png" alt="Amocho, el panda rojo educador de Amocho Kids" class="mascot-img floating" width="420" height="420" />
+            <!-- Etiquetas flotantes decorativas -->
+            <div class="floating-badge badge-1">📚 Letras</div>
+            <div class="floating-badge badge-2">🔢 Números</div>
+            <div class="floating-badge badge-3">🎵 Música</div>
+            <div class="floating-badge badge-4">🎨 Colores</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Ola decorativa -->
+    <div class="wave-bottom">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path fill="#ffffff" d="M0,60 C360,100 1080,20 1440,60 L1440,100 L0,100 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== TARJETAS DE SECCIONES ===== -->
+  <section class="sections-cards py-5" aria-label="Nuestras secciones">
+    <div class="container">
+      <h2 class="section-title text-center mb-2">¿Qué encontrarás aquí?</h2>
+      <p class="section-subtitle text-center mb-5">Todo lo que necesitan los niños y los papás en un solo lugar</p>
+      <div class="row g-4">
+
+        <div class="col-sm-6 col-lg-4">
+          <a href="pages/videos.html" class="card-section card-videos" aria-label="Ir a Videos educativos">
+            <div class="card-icon">🎬</div>
+            <h3>Videos</h3>
+            <p>Episodios cortos y divertidos para aprender letras, números, colores y más.</p>
+            <span class="card-cta">Ver videos <i class="bi bi-arrow-right-circle-fill"></i></span>
+          </a>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <a href="pages/canciones.html" class="card-section card-canciones" aria-label="Ir a Canciones infantiles">
+            <div class="card-icon">🎵</div>
+            <h3>Canciones</h3>
+            <p>Canciones pegadizas que enseñan mientras cantan y bailan juntos.</p>
+            <span class="card-cta">Escuchar <i class="bi bi-arrow-right-circle-fill"></i></span>
+          </a>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <a href="pages/juegos.html" class="card-section card-juegos" aria-label="Ir a Juegos educativos">
+            <div class="card-icon">🎮</div>
+            <h3>Juegos</h3>
+            <p>Actividades interactivas y juegos pensados para estimular la mente de los pequeños.</p>
+            <span class="card-cta">¡A jugar! <i class="bi bi-arrow-right-circle-fill"></i></span>
+          </a>
+        </div>
+
+        <div class="col-sm-6 col-lg-6">
+          <a href="pages/comunidad.html" class="card-section card-comunidad" aria-label="Ir a la Comunidad de papás">
+            <div class="card-icon">👨‍👩‍👧‍👦</div>
+            <h3>Comunidad</h3>
+            <p>Un espacio para papás y mamás: comparte experiencias, consejos y actividades.</p>
+            <span class="card-cta">Unirme <i class="bi bi-arrow-right-circle-fill"></i></span>
+          </a>
+        </div>
+
+        <div class="col-sm-12 col-lg-6">
+          <a href="pages/material.html" class="card-section card-material" aria-label="Ir a Material descargable para padres">
+            <div class="card-icon">📥</div>
+            <h3>Material para Papás</h3>
+            <p>Guías, actividades imprimibles y recursos especiales diseñados para acompañar el aprendizaje en casa.</p>
+            <span class="card-cta">Descargar gratis <i class="bi bi-arrow-right-circle-fill"></i></span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACERCA DE AMOCHO ===== -->
+  <section class="about-section py-5" aria-label="Acerca de Amocho Kids">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center">
+          <img src="images/AmochoKids.png" alt="Amocho el panda sonriente listo para enseñar" class="about-img" width="320" loading="lazy" />
+        </div>
+        <div class="col-lg-7">
+          <span class="badge-section">Nuestra misión</span>
+          <h2 class="about-title">Acompañamos el desarrollo<br /><span class="highlight">desde el primer paso</span></h2>
+          <p class="about-text">En Amocho Kids creemos que los primeros años son fundamentales. Por eso creamos contenido pensado especialmente para niños de <strong>2 a 5 años</strong>, enfocado en estimular:</p>
+          <ul class="development-list">
+            <li><span class="dev-icon">🧠</span> <strong>Desarrollo cognitivo</strong> – Números, letras y lógica</li>
+            <li><span class="dev-icon">🗣️</span> <strong>Lenguaje y comunicación</strong> – Vocabulario y expresión</li>
+            <li><span class="dev-icon">🎨</span> <strong>Creatividad</strong> – Arte, música y juego libre</li>
+            <li><span class="dev-icon">❤️</span> <strong>Habilidades emocionales</strong> – Empatía y convivencia</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BANNER DE REDES SOCIALES ===== -->
+  <section class="rrss-banner py-5" aria-label="Síguenos en redes sociales">
+    <div class="container text-center">
+      <h2 class="rrss-title">¡Síguenos y no te pierdas nada!</h2>
+      <p class="rrss-sub">Nuevos videos, canciones y sorpresas cada semana</p>
+      <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+        <a href="https://www.instagram.com/amochokids" class="rrss-card" aria-label="Instagram Amocho Kids">
+          <i class="bi bi-instagram"></i>
+          <span>@amochokids</span>
+        </a>
+        <a href="https://www.youtube.com/@amochokids" class="rrss-card" aria-label="YouTube Amocho Kids">
+          <i class="bi bi-youtube"></i>
+          <span>Amocho Kids</span>
+        </a>
+        <a href="https://www.tiktok.com/@amochokids" class="rrss-card" aria-label="TikTok Amocho Kids">
+          <i class="bi bi-tiktok"></i>
+          <span>@amochokids</span>
+        </a>
+        <a href="https://www.facebook.com/amochokids" class="rrss-card" aria-label="Facebook Amocho Kids">
+          <i class="bi bi-facebook"></i>
+          <span>Amocho Kids</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4 py-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/AmochoKids.png" alt="Logo Amocho Kids" width="40" />
+            <span class="brand-name text-white">Amocho <span class="brand-accent">Kids</span></span>
+          </div>
+          <p class="footer-desc">Educación y diversión para los más pequeños. Acompañando familias desde los primeros pasos.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="footer-heading">Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="pages/videos.html">🎬 Videos</a></li>
+            <li><a href="pages/canciones.html">🎵 Canciones</a></li>
+            <li><a href="pages/juegos.html">🎮 Juegos</a></li>
+            <li><a href="pages/comunidad.html">👨‍👩‍👧 Comunidad</a></li>
+            <li><a href="pages/material.html">📥 Material para Papás</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="footer-heading">Síguenos</h4>
+          <div class="d-flex gap-3">
+            <a href="https://www.instagram.com/amochokids" class="social-btn-footer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@amochokids" class="social-btn-footer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.tiktok.com/@amochokids" class="social-btn-footer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.facebook.com/amochokids" class="social-btn-footer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center py-3">
+        <p>© 2026 Amocho Kids. Hecho con ❤️ para los más pequeños.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS personalizado -->
+  <script src="js/main.js"></script>
+</body>
+</html>

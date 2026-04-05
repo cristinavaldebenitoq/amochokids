@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Material educativo descargable gratuito para papás: guías de actividades, imprimibles y recursos para estimular el aprendizaje en casa." />
+  <meta name="keywords" content="material descargable niños, guías educativas padres, imprimibles infantiles, actividades en casa, recursos educativos gratis" />
+  <title>Material para Papás – Amocho Kids 📥</title>
+  <link rel="icon" type="image/x-icon" href="../images/AmochoKids.png">
+  <link rel="icon" type="image/x-icon" href="images/AmochoKids.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+        <img src="../images/AmochoKids.png" alt="Logo Amocho Kids" width="50" height="50" />
+        <span class="brand-name">Amocho <span class="brand-accent">Kids</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html"><i class="bi bi-house-heart-fill"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="videos.html"><i class="bi bi-play-circle-fill"></i> Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="canciones.html"><i class="bi bi-music-note-beamed"></i> Canciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos.html"><i class="bi bi-controller"></i> Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="comunidad.html"><i class="bi bi-people-fill"></i> Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link btn-material active" href="material.html"><i class="bi bi-download"></i> Material</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ENCABEZADO DE PÁGINA -->
+  <section class="page-hero page-hero--material" aria-label="Encabezado de Material descargable">
+    <div class="container text-center">
+      <div class="page-hero-icon">📥</div>
+      <h1 class="page-hero-title">Material para <span class="highlight">Papás</span></h1>
+      <p class="page-hero-desc">Recursos gratuitos para acompañar el aprendizaje en casa</p>
+    </div>
+  </section>
+
+  <!-- INTRODUCCIÓN PARA PADRES -->
+  <section class="padres-intro py-5" aria-label="Introducción al material para padres">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge-section">Para ti, papá y mamá</span>
+          <h2 class="about-title">Tu rol es <span class="highlight">clave</span> en el aprendizaje</h2>
+          <p class="about-text">Los primeros años son fundamentales. Con nuestros materiales podrás crear momentos de aprendizaje en casa que se transformarán en recuerdos hermosos.</p>
+          <ul class="development-list">
+            <li><span class="dev-icon">📄</span> <strong>Guías paso a paso</strong> – Actividades sencillas y efectivas</li>
+            <li><span class="dev-icon">🖨️</span> <strong>Imprimibles listos para usar</strong> – Solo imprime y juega</li>
+            <li><span class="dev-icon">📅</span> <strong>Rutinas y calendarios</strong> – Para organizar el día a día</li>
+            <li><span class="dev-icon">💡</span> <strong>Consejos educativos</strong> – Tips de expertos en crianza</li>
+          </ul>
+        </div>
+        <div class="col-lg-6 text-center">
+          <div class="padres-visual" aria-hidden="true">
+            <span class="padres-emoji">👨‍👩‍👧</span>
+            <div class="padres-bubble bubble-1">📚 Guías</div>
+            <div class="padres-bubble bubble-2">🖨️ Imprimibles</div>
+            <div class="padres-bubble bubble-3">🎯 Actividades</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS DESCARGABLES -->
+  <section class="material-section py-4 pb-5" aria-label="Recursos descargables">
+    <div class="container">
+      <h2 class="section-title text-center mb-2">Recursos Disponibles</h2>
+      <p class="section-subtitle text-center mb-5">Todo gratis, todo pensado para ti</p>
+
+      <!-- FILTROS POR CATEGORÍA -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="guias">📄 Guías</button>
+        <button class="filter-btn" data-filter="imprimibles">🖨️ Imprimibles</button>
+        <button class="filter-btn" data-filter="rutinas">📅 Rutinas</button>
+        <button class="filter-btn" data-filter="tips">💡 Consejos</button>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="guias">
+          <div class="material-card">
+            <div class="material-preview mat-azul">
+              <span aria-hidden="true">📖</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">📄 Guía</span>
+              <h3 class="material-title">Guía de Estimulación 2-3 años</h3>
+              <p class="material-desc">Actividades prácticas para estimular el desarrollo cognitivo, motor y emocional.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 12 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar Guía de Estimulación 2-3 años">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="imprimibles">
+          <div class="material-card">
+            <div class="material-preview mat-verde">
+              <span aria-hidden="true">🖨️</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">🖨️ Imprimible</span>
+              <h3 class="material-title">Abecedario para Colorear</h3>
+              <p class="material-desc">26 láminas del abecedario listas para imprimir y colorear en familia.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 26 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar Abecedario para Colorear">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="rutinas">
+          <div class="material-card">
+            <div class="material-preview mat-amarillo">
+              <span aria-hidden="true">📅</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">📅 Rutina</span>
+              <h3 class="material-title">Rutina Diaria Visual</h3>
+              <p class="material-desc">Tablero visual con íconos para organizar la rutina del día de los niños.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 4 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar Rutina Diaria Visual">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="imprimibles">
+          <div class="material-card">
+            <div class="material-preview mat-rojo">
+              <span aria-hidden="true">🔢</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">🖨️ Imprimible</span>
+              <h3 class="material-title">Números para Trazar</h3>
+              <p class="material-desc">Hojas de actividad para trazar y practicar los números del 1 al 10.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 10 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar Números para Trazar">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="tips">
+          <div class="material-card">
+            <div class="material-preview mat-morado">
+              <span aria-hidden="true">💡</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">💡 Consejos</span>
+              <h3 class="material-title">30 Ideas de Juego en Casa</h3>
+              <p class="material-desc">Actividades sin pantallas para hacer en casa con materiales simples.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 8 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar 30 Ideas de Juego en Casa">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 material-item" data-cat="guias">
+          <div class="material-card">
+            <div class="material-preview mat-naranja">
+              <span aria-hidden="true">❤️</span>
+            </div>
+            <div class="material-body">
+              <span class="material-tag">📄 Guía</span>
+              <h3 class="material-title">Guía de Emociones 3-5 años</h3>
+              <p class="material-desc">Cómo acompañar las emociones de tus hijos con herramientas prácticas.</p>
+              <div class="material-meta">
+                <span><i class="bi bi-file-earmark-pdf"></i> PDF • 15 páginas</span>
+                <span class="material-free">GRATIS</span>
+              </div>
+              <a href="#" class="btn btn-download" download aria-label="Descargar Guía de Emociones 3-5 años">
+                <i class="bi bi-download"></i> Descargar gratis
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4 py-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="../images/AmochoKids.png" alt="Logo Amocho Kids" width="40" />
+            <span class="brand-name text-white">Amocho <span class="brand-accent">Kids</span></span>
+          </div>
+          <p class="footer-desc">Educación y diversión para los más pequeños.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="footer-heading">Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="videos.html">🎬 Videos</a></li>
+            <li><a href="canciones.html">🎵 Canciones</a></li>
+            <li><a href="juegos.html">🎮 Juegos</a></li>
+            <li><a href="comunidad.html">👨‍👩‍👧 Comunidad</a></li>
+            <li><a href="material.html">📥 Material para Papás</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="footer-heading">Síguenos</h4>
+         <div class="d-flex gap-3">
+            <a href="https://www.instagram.com/amochokids" class="social-btn-footer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@amochokids" class="social-btn-footer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.tiktok.com/@amochokids" class="social-btn-footer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.facebook.com/amochokids" class="social-btn-footer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center py-3">
+        <p>© 2025 Amocho Kids. Hecho con ❤️ para los más pequeños.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

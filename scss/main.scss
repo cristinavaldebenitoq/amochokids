@@ -1,0 +1,1069 @@
+// =============================================
+// AMOCHO KIDS – ESTILOS PRINCIPALES (SASS)
+// Compilar con: sass scss/main.scss css/main.css --watch
+// =============================================
+
+// =============================================
+// 1. VARIABLES
+// =============================================
+$primary:     #FF6B35;    // Naranja vibrante
+$secondary:   #FFD23F;    // Amarillo alegre
+$accent:      #4ECDC4;    // Turquesa fresco
+$dark:        #1A1A2E;    // Azul muy oscuro
+$light:       #FFF8F0;    // Crema cálido
+$text:        #3A3A5C;    // Azul grisáceo
+$white:       #FFFFFF;
+
+// Colores por sección
+$color-videos:     #FF6B35;
+$color-canciones:  #A855F7;
+$color-juegos:     #10B981;
+$color-comunidad:  #3B82F6;
+$color-material:   #F59E0B;
+
+// Tipografía
+$font-display: 'Baloo 2', cursive;
+$font-body:    'Nunito', sans-serif;
+
+// Bordes y sombras
+$radius-sm:   12px;
+$radius-md:   20px;
+$radius-lg:   32px;
+$radius-pill: 100px;
+
+$shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.08);
+$shadow-mid:  0 8px 32px rgba(0, 0, 0, 0.12);
+$shadow-pop:  0 12px 40px rgba(0, 0, 0, 0.18);
+
+// =============================================
+// 2. RESET Y BASE
+// =============================================
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: $font-body;
+  color: $text;
+  background-color: $white;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; }
+
+a { text-decoration: none; }
+
+// =============================================
+// 3. TIPOGRAFÍA
+// =============================================
+h1, h2, h3, h4, h5 {
+  font-family: $font-display;
+  color: $dark;
+  line-height: 1.2;
+}
+
+.section-title {
+  font-family: $font-display;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: $dark;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: lighten($text, 20%);
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.highlight {
+  color: $primary;
+  position: relative;
+}
+
+// =============================================
+// 4. BARRA DE NAVEGACIÓN
+// =============================================
+.navbar-custom {
+  background: $white;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  padding: 0.6rem 0;
+
+  .brand-name {
+    font-family: $font-display;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: $dark;
+  }
+
+  .brand-accent { color: $primary; }
+
+  .nav-link {
+    font-family: $font-body;
+    font-weight: 700;
+    color: $text;
+    border-radius: $radius-pill;
+    padding: 0.4rem 0.9rem;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+
+    &:hover, &.active {
+      background: lighten($primary, 38%);
+      color: $primary;
+    }
+  }
+
+  // Botón destacado para Material
+  .btn-material {
+    background: $primary;
+    color: $white !important;
+    padding: 0.4rem 1.1rem;
+
+    &:hover {
+      background: darken($primary, 8%);
+      color: $white !important;
+    }
+  }
+
+  .navbar-toggler {
+    border: 2px solid $primary;
+    border-radius: $radius-sm;
+  }
+}
+
+// =============================================
+// 5. HERO (PÁGINA DE INICIO)
+// =============================================
+.hero-section {
+  background: linear-gradient(135deg, #FFF8F0 0%, #FFE8D6 40%, #E8F4FD 100%);
+  padding: 80px 0 0;
+  position: relative;
+  overflow: hidden;
+
+  // Círculo decorativo de fondo
+  &::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba($secondary, 0.3), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+}
+
+.min-vh-hero { min-height: 85vh; }
+
+// Etiqueta de edad
+.badge-age {
+  display: inline-block;
+  background: $secondary;
+  color: $dark;
+  font-weight: 800;
+  padding: 0.4rem 1.2rem;
+  border-radius: $radius-pill;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  animation: fadeInDown 0.6s ease;
+}
+
+.hero-title {
+  font-family: $font-display;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: $dark;
+  margin-bottom: 1.2rem;
+  animation: fadeInDown 0.7s ease;
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  color: $text;
+  max-width: 480px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+  animation: fadeInDown 0.8s ease;
+}
+
+// Mascota con animación flotante
+.mascot-wrapper {
+  position: relative;
+  display: inline-block;
+  animation: fadeIn 1s ease;
+}
+
+.mascot-img {
+  max-width: 420px;
+  width: 90%;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+  transition: transform 0.3s ease;
+
+  &:hover { transform: scale(1.03); }
+}
+
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+// Etiquetas flotantes alrededor de la mascota
+.floating-badge {
+  position: absolute;
+  background: $white;
+  border-radius: $radius-pill;
+  padding: 0.5rem 1rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+  box-shadow: $shadow-mid;
+  white-space: nowrap;
+
+  &.badge-1 { top: 15%; left: -10%; animation: floatBadge 2.5s ease-in-out infinite; }
+  &.badge-2 { top: 30%; right: -8%; animation: floatBadge 3s ease-in-out infinite 0.5s; }
+  &.badge-3 { bottom: 30%; left: -8%; animation: floatBadge 2.8s ease-in-out infinite 1s; }
+  &.badge-4 { bottom: 18%; right: -5%; animation: floatBadge 3.2s ease-in-out infinite 1.5s; }
+
+  @media (max-width: 768px) { display: none; }
+}
+
+// Botones principales
+.btn-primary-custom {
+  background: $primary;
+  color: $white;
+  border: none;
+  border-radius: $radius-pill;
+  font-family: $font-display;
+  font-weight: 700;
+  padding: 0.8rem 1.8rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba($primary, 0.4);
+
+  &:hover {
+    background: darken($primary, 8%);
+    color: $white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba($primary, 0.5);
+  }
+}
+
+.btn-outline-custom {
+  background: transparent;
+  color: $primary;
+  border: 2.5px solid $primary;
+  border-radius: $radius-pill;
+  font-family: $font-display;
+  font-weight: 700;
+  padding: 0.8rem 1.8rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $primary;
+    color: $white;
+    transform: translateY(-2px);
+  }
+}
+
+// Bloque de redes sociales en el hero
+.social-follow { .follow-text { font-weight: 700; color: $text; margin-bottom: 0.5rem; } }
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: $white;
+  border-radius: 50%;
+  box-shadow: $shadow-soft;
+  font-size: 1.2rem;
+  color: $dark;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $primary;
+    color: $white;
+    transform: translateY(-3px);
+    box-shadow: $shadow-mid;
+  }
+}
+
+// Ola decorativa inferior del hero
+.wave-bottom {
+  line-height: 0;
+  svg { display: block; width: 100%; }
+}
+
+// =============================================
+// 6. TARJETAS DE SECCIONES (INICIO)
+// =============================================
+.sections-cards {
+  background: $white;
+
+  .card-section {
+    display: flex;
+    flex-direction: column;
+    background: $white;
+    border-radius: $radius-md;
+    padding: 2rem;
+    box-shadow: $shadow-soft;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    height: 100%;
+    color: $text;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: $shadow-pop;
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-family: $font-display;
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    p { color: lighten($text, 15%); margin-bottom: 1rem; flex: 1; }
+
+    .card-cta {
+      font-weight: 700;
+      color: $primary;
+      font-size: 0.95rem;
+    }
+
+    // Color distintivo por sección
+    &.card-videos    { border-color: $color-videos;    &:hover { background: lighten($color-videos, 42%); }    h3 { color: $color-videos; } }
+    &.card-canciones { border-color: $color-canciones; &:hover { background: lighten($color-canciones, 38%); } h3 { color: $color-canciones; } }
+    &.card-juegos    { border-color: $color-juegos;    &:hover { background: lighten($color-juegos, 50%); }    h3 { color: $color-juegos; } }
+    &.card-comunidad { border-color: $color-comunidad; &:hover { background: lighten($color-comunidad, 42%); } h3 { color: $color-comunidad; } }
+    &.card-material  { border-color: $color-material;  &:hover { background: lighten($color-material, 38%); }  h3 { color: $color-material; } }
+  }
+}
+
+// =============================================
+// 7. SECCIÓN ACERCA DE (INICIO)
+// =============================================
+.about-section {
+  background: $light;
+
+  .badge-section {
+    display: inline-block;
+    background: $accent;
+    color: $dark;
+    font-weight: 800;
+    padding: 0.4rem 1.2rem;
+    border-radius: $radius-pill;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .about-title {
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+  }
+
+  .about-text {
+    font-size: 1.05rem;
+    color: $text;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+  }
+
+  .about-img {
+    border-radius: $radius-lg;
+    filter: drop-shadow(0 16px 40px rgba(0,0,0,0.12));
+    animation: floating 4s ease-in-out infinite;
+  }
+}
+
+// Lista de áreas de desarrollo
+.development-list {
+  list-style: none;
+  padding: 0;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid rgba($text, 0.08);
+    font-size: 1rem;
+
+    .dev-icon { font-size: 1.4rem; flex-shrink: 0; }
+  }
+}
+
+// =============================================
+// 8. BANNER DE REDES SOCIALES
+// =============================================
+.rrss-banner {
+  background: linear-gradient(135deg, $dark, darken($dark, 5%));
+
+  .rrss-title {
+    font-family: $font-display;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    color: $white;
+  }
+
+  .rrss-sub {
+    color: rgba($white, 0.7);
+    margin-bottom: 0;
+  }
+
+  .rrss-card {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    background: rgba($white, 0.08);
+    border: 2px solid rgba($white, 0.15);
+    border-radius: $radius-md;
+    padding: 0.9rem 1.6rem;
+    color: $white;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+
+    i { font-size: 1.4rem; }
+
+    &:hover {
+      background: $primary;
+      border-color: $primary;
+      transform: translateY(-3px);
+    }
+  }
+}
+
+// =============================================
+// 9. ENCABEZADO DE PÁGINAS INTERNAS
+// =============================================
+.page-hero {
+  padding: 70px 0 60px;
+  position: relative;
+  overflow: hidden;
+
+  // Fondo diferente por sección
+  &--videos    { background: linear-gradient(135deg, #FFF3EE, #FFD4C2); }
+  &--canciones { background: linear-gradient(135deg, #F5F0FF, #E5D0FF); }
+  &--juegos    { background: linear-gradient(135deg, #EEFAF6, #C6F0E4); }
+  &--comunidad { background: linear-gradient(135deg, #EEF4FF, #C7DCFF); }
+  &--material  { background: linear-gradient(135deg, #FFFBEE, #FFF0B0); }
+
+  .page-hero-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    animation: bounceIn 0.8s ease;
+  }
+
+  .page-hero-title {
+    font-family: $font-display;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 900;
+    margin-bottom: 0.8rem;
+  }
+
+  .page-hero-desc {
+    font-size: 1.15rem;
+    color: $text;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+
+// =============================================
+// 10. BOTONES DE FILTRO
+// =============================================
+.filter-btn {
+  background: rgba($dark, 0.06);
+  border: 2px solid transparent;
+  border-radius: $radius-pill;
+  padding: 0.5rem 1.2rem;
+  font-family: $font-body;
+  font-weight: 700;
+  color: $text;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+
+  &:hover, &.active {
+    background: $primary;
+    color: $white;
+    border-color: $primary;
+  }
+}
+
+// =============================================
+// 11. TARJETAS DE VIDEOS
+// =============================================
+.video-card {
+  background: $white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: $shadow-pop;
+
+    .play-overlay { opacity: 1; }
+  }
+}
+
+.video-thumb {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
+  &:hover img { transform: scale(1.05); }
+}
+
+// Capa de reproducción sobre el thumbnail
+.play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba($dark, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+
+  i {
+    font-size: 3.5rem;
+    color: $white;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+  }
+}
+
+.video-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: $dark;
+  color: $white;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: $radius-pill;
+}
+
+.video-info {
+  padding: 1.2rem;
+
+  .video-title { font-family: $font-display; font-size: 1.05rem; font-weight: 800; margin-bottom: 0.4rem; }
+  .video-desc  { font-size: 0.9rem; color: lighten($text, 20%); margin-bottom: 0.8rem; }
+
+  .video-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.82rem;
+    color: lighten($text, 30%);
+    font-weight: 600;
+  }
+}
+
+// =============================================
+// 12. TARJETAS DE CANCIONES
+// =============================================
+.song-card {
+  background: $white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover { transform: translateY(-5px); box-shadow: $shadow-pop; }
+}
+
+// Portada de canción con colores distintos
+.song-cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+
+  .song-emoji { font-size: 3.5rem; }
+
+  &.cover-amarillo { background: linear-gradient(135deg, #FFE082, #FFCA28); }
+  &.cover-azul     { background: linear-gradient(135deg, #90CAF9, #42A5F5); }
+  &.cover-verde    { background: linear-gradient(135deg, #A5D6A7, #66BB6A); }
+  &.cover-rojo     { background: linear-gradient(135deg, #EF9A9A, #EF5350); }
+  &.cover-morado   { background: linear-gradient(135deg, #CE93D8, #AB47BC); }
+  &.cover-naranja  { background: linear-gradient(135deg, #FFCC80, #FFA726); }
+}
+
+.song-body {
+  padding: 1.2rem;
+
+  .song-title { font-family: $font-display; font-size: 1rem; font-weight: 800; margin-bottom: 0.4rem; }
+  .song-desc  { font-size: 0.88rem; color: lighten($text, 20%); margin-bottom: 0.8rem; }
+
+  .song-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .song-tag  { background: $light; border-radius: $radius-pill; padding: 0.25rem 0.7rem; font-size: 0.78rem; font-weight: 700; color: $text; }
+}
+
+// Mini reproductor de audio
+.song-player {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.play-song-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: $primary;
+  color: $white;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+
+  &:hover { background: darken($primary, 10%); transform: scale(1.1); }
+}
+
+// Animación de onda de audio
+.song-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex: 1;
+
+  span {
+    display: block;
+    width: 4px;
+    border-radius: 2px;
+    background: lighten($primary, 20%);
+    animation: waveBar 1.2s ease-in-out infinite;
+
+    @for $i from 1 through 5 {
+      &:nth-child(#{$i}) {
+        height: #{8 + $i * 4}px;
+        animation-delay: #{$i * 0.1}s;
+      }
+    }
+  }
+}
+
+.song-duration { font-size: 0.82rem; font-weight: 700; color: lighten($text, 30%); }
+
+// Barra de notas musicales decorativas
+.music-notes-bar {
+  background: $light;
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  letter-spacing: 1rem;
+  overflow: hidden;
+  animation: scrollNotes 8s linear infinite;
+}
+
+// =============================================
+// 13. TARJETAS DE JUEGOS
+// =============================================
+.game-card {
+  background: $white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover { transform: translateY(-6px); box-shadow: $shadow-pop; }
+}
+
+// Imagen decorativa con fondo de color por tipo de juego
+.game-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem;
+  position: relative;
+
+  .game-big-emoji { font-size: 4rem; }
+
+  &--memoria   { background: linear-gradient(135deg, #B2EBF2, #80DEEA); }
+  &--colores   { background: linear-gradient(135deg, #FFCCBC, #FF8A65); }
+  &--numeros   { background: linear-gradient(135deg, #C8E6C9, #66BB6A); }
+  &--letras    { background: linear-gradient(135deg, #D1C4E9, #9575CD); }
+  &--formas    { background: linear-gradient(135deg, #FFF9C4, #FFF176); }
+  &--puzzle    { background: linear-gradient(135deg, #F8BBD9, #F48FB1); }
+}
+
+.game-body {
+  padding: 1.3rem;
+
+  .game-age-badge {
+    display: inline-block;
+    background: $light;
+    border-radius: $radius-pill;
+    padding: 0.25rem 0.8rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: $text;
+    margin-bottom: 0.6rem;
+  }
+
+  .game-title { font-family: $font-display; font-size: 1.05rem; font-weight: 800; margin-bottom: 0.4rem; }
+  .game-desc  { font-size: 0.88rem; color: lighten($text, 20%); margin-bottom: 0.8rem; }
+
+  .game-skills { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .skill-tag   { background: $light; border-radius: $radius-pill; padding: 0.25rem 0.7rem; font-size: 0.78rem; font-weight: 700; }
+}
+
+.btn-game {
+  width: 100%;
+  background: $color-juegos;
+  color: $white;
+  border-radius: $radius-pill;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.2s ease;
+  text-align: center;
+  display: block;
+
+  &:hover { background: darken($color-juegos, 8%); color: $white; transform: translateY(-2px); }
+}
+
+// =============================================
+// 14. COMUNIDAD
+// =============================================
+.stat-card {
+  background: $white;
+  border-radius: $radius-md;
+  padding: 1.5rem 1rem;
+  box-shadow: $shadow-soft;
+
+  .stat-number { display: block; font-family: $font-display; font-size: 1.8rem; font-weight: 900; color: $primary; }
+  .stat-label  { font-size: 0.9rem; color: lighten($text, 20%); font-weight: 600; }
+}
+
+.channel-card {
+  background: $white;
+  border-radius: $radius-md;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover { transform: translateY(-5px); box-shadow: $shadow-pop; }
+
+  .channel-icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+
+  h3 { font-family: $font-display; font-weight: 800; font-size: 1.2rem; margin-bottom: 0.5rem; }
+  p  { font-size: 0.9rem; color: lighten($text, 20%); margin-bottom: 0.8rem; }
+
+  .channel-followers { display: block; font-weight: 700; font-size: 0.85rem; margin-bottom: 1rem; color: lighten($text, 30%); }
+
+  // Color del ícono por red social
+  &.channel-instagram { .channel-icon { color: #E4405F; } }
+  &.channel-youtube   { .channel-icon { color: #FF0000; } }
+  &.channel-tiktok    { .channel-icon { color: #000000; } }
+  &.channel-facebook  { .channel-icon { color: #1877F2; } }
+  &.channel-whatsapp  { .channel-icon { color: #25D366; } }
+}
+
+.btn-channel {
+  background: $primary;
+  color: $white;
+  border-radius: $radius-pill;
+  font-weight: 700;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.2s ease;
+  width: 100%;
+
+  &:hover { background: darken($primary, 8%); color: $white; }
+}
+
+.testimonio-card {
+  background: $white;
+  border-radius: $radius-md;
+  padding: 1.8rem;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover { transform: translateY(-4px); box-shadow: $shadow-mid; }
+
+  .testimonio-stars { font-size: 1rem; margin-bottom: 0.8rem; }
+  .testimonio-text  { font-size: 0.95rem; line-height: 1.6; color: $text; margin-bottom: 1.2rem; font-style: italic; }
+
+  .testimonio-author {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    .testimonio-avatar { font-size: 2rem; }
+
+    strong { display: block; font-weight: 700; }
+    span   { font-size: 0.82rem; color: lighten($text, 30%); }
+  }
+}
+
+// Bloque del formulario de newsletter
+.newsletter-box {
+  background: linear-gradient(135deg, lighten($primary, 35%), lighten($secondary, 15%));
+  border-radius: $radius-lg;
+  padding: 3rem 2rem;
+
+  h2 { font-family: $font-display; font-size: 1.8rem; font-weight: 800; }
+
+  .newsletter-input {
+    border: 2px solid rgba($dark, 0.12);
+    border-radius: $radius-pill;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    font-family: $font-body;
+    min-width: 280px;
+    outline: none;
+
+    &:focus { border-color: $primary; }
+  }
+
+  .newsletter-legal { font-size: 0.8rem; color: lighten($text, 30%); margin-top: 1rem; }
+}
+
+// =============================================
+// 15. TARJETAS DE MATERIAL DESCARGABLE
+// =============================================
+.material-card {
+  background: $white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+  height: 100%;
+
+  &:hover { transform: translateY(-5px); box-shadow: $shadow-pop; }
+}
+
+// Vista previa con color por tipo
+.material-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-size: 3.5rem;
+
+  &.mat-azul    { background: linear-gradient(135deg, #BBDEFB, #90CAF9); }
+  &.mat-verde   { background: linear-gradient(135deg, #C8E6C9, #A5D6A7); }
+  &.mat-amarillo { background: linear-gradient(135deg, #FFF9C4, #FFF176); }
+  &.mat-rojo    { background: linear-gradient(135deg, #FFCDD2, #EF9A9A); }
+  &.mat-morado  { background: linear-gradient(135deg, #E1BEE7, #CE93D8); }
+  &.mat-naranja { background: linear-gradient(135deg, #FFE0B2, #FFCC80); }
+}
+
+.material-body {
+  padding: 1.3rem;
+
+  .material-tag   { display: inline-block; background: $light; border-radius: $radius-pill; padding: 0.25rem 0.8rem; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.6rem; }
+  .material-title { font-family: $font-display; font-size: 1.05rem; font-weight: 800; margin-bottom: 0.4rem; }
+  .material-desc  { font-size: 0.88rem; color: lighten($text, 20%); margin-bottom: 0.8rem; }
+
+  .material-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 0.82rem;
+    color: lighten($text, 30%);
+    font-weight: 600;
+
+    .material-free { background: #D4EDDA; color: #155724; border-radius: $radius-pill; padding: 0.2rem 0.7rem; font-weight: 800; }
+  }
+}
+
+.btn-download {
+  width: 100%;
+  background: $color-material;
+  color: $dark;
+  border-radius: $radius-pill;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  text-align: center;
+  display: block;
+  transition: all 0.2s ease;
+
+  &:hover { background: darken($color-material, 8%); color: $dark; transform: translateY(-2px); }
+}
+
+// Visual decorativo de la sección de padres
+.padres-visual {
+  position: relative;
+  display: inline-block;
+  padding: 2rem;
+
+  .padres-emoji { font-size: 7rem; display: block; }
+
+  .padres-bubble {
+    position: absolute;
+    background: $white;
+    border-radius: $radius-pill;
+    padding: 0.5rem 1.2rem;
+    font-weight: 800;
+    font-size: 0.9rem;
+    box-shadow: $shadow-mid;
+
+    &.bubble-1 { top: 5%; right: 0; animation: floatBadge 2.5s ease-in-out infinite; }
+    &.bubble-2 { bottom: 30%; left: -10%; animation: floatBadge 3s ease-in-out infinite 0.7s; }
+    &.bubble-3 { bottom: 10%; right: 5%; animation: floatBadge 2.8s ease-in-out infinite 1.2s; }
+  }
+}
+
+// =============================================
+// 16. PIE DE PÁGINA
+// =============================================
+.site-footer {
+  background: $dark;
+
+  .footer-desc { color: rgba($white, 0.6); font-size: 0.9rem; line-height: 1.7; }
+
+  .footer-heading {
+    font-family: $font-display;
+    font-size: 1rem;
+    font-weight: 800;
+    color: $white;
+    margin-bottom: 1rem;
+  }
+
+  .footer-links {
+    list-style: none;
+    padding: 0;
+
+    li { margin-bottom: 0.5rem; }
+
+    a {
+      color: rgba($white, 0.6);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+
+      &:hover { color: $primary; }
+    }
+  }
+
+  .social-btn-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba($white, 0.08);
+    border-radius: 50%;
+    color: rgba($white, 0.7);
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+
+    &:hover { background: $primary; color: $white; transform: translateY(-2px); }
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba($white, 0.08);
+    p { color: rgba($white, 0.4); font-size: 0.85rem; margin: 0; }
+  }
+}
+
+// =============================================
+// 17. ANIMACIONES
+// =============================================
+@keyframes floating {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-16px); }
+}
+
+@keyframes floatBadge {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%       { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes bounceIn {
+  0%   { opacity: 0; transform: scale(0.5); }
+  70%  { transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.5); }
+  50%       { transform: scaleY(1.5); }
+}
+
+@keyframes scrollNotes {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+// =============================================
+// 18. DISEÑO RESPONSIVE – MEDIA QUERIES
+// =============================================
+
+// Tablet (≤ 991px)
+@media (max-width: 991px) {
+  .hero-section { padding-top: 60px; }
+  .min-vh-hero  { min-height: auto; padding: 2rem 0; }
+  .mascot-img   { max-width: 280px; }
+  .hero-title   { font-size: 2.2rem; }
+  .channel-card { margin-bottom: 0; }
+}
+
+// Celular (≤ 767px)
+@media (max-width: 767px) {
+  .hero-title { font-size: 1.9rem; }
+  .hero-desc  { font-size: 1rem; }
+
+  .page-hero { padding: 50px 0 40px; }
+
+  .newsletter-input { min-width: 100%; }
+
+  .song-cover { padding: 1.5rem; .song-emoji { font-size: 2.5rem; } }
+
+  .padres-bubble { display: none; }
+
+  .stat-card { padding: 1rem 0.5rem; .stat-number { font-size: 1.4rem; } }
+}
+
+// Pantallas muy pequeñas (≤ 480px)
+@media (max-width: 480px) {
+  .hero-buttons { flex-direction: column; align-items: flex-start; }
+
+  .rrss-card { padding: 0.7rem 1rem; font-size: 0.9rem; }
+
+  .material-preview { padding: 1.5rem; font-size: 2.5rem; }
+}
